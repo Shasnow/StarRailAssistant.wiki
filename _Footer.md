@@ -1,1 +1,1 @@
-### [FAQ](https://github.com/Shasnow/StarRailAssistant/wiki/FAQ) | [下载和安装](https://github.com/Shasnow/StarRailAssistant/wiki/Install) | [帮助](https://github.com/Shasnow/StarRailAssistant/wiki/HELP)
+### [FAQ](https://github.com/Shasnow/StarRailAssistant/wiki/FAQ) | [下载和安装](https://github.com/Shasnow/StarRailAssistant/wiki/Install) | [帮助](https://github.com/Shasnow/StarRailAssistant/wiki/HELP) | [使用说明](https://github.com/Shasnow/StarRailAssistant/wiki/Usage)
