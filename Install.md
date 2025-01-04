@@ -1,7 +1,7 @@
 # 下载和安装
 下载链接：  
-下载更新器，借助更新器下载：[SRA更新器](https://github.com/Shasnow/StarRailAssistant/releases/download/v0.6.5/SRAUpdater.exe)  
-或者直接下载本体，里面包含了更新器：[SRAv0.6.5](https://github.com/Shasnow/StarRailAssistant/releases/download/v0.6.5/StarRailAssistant_v0.6.5.zip)
+下载更新器，借助更新器下载：[SRA更新器](https://github.com/Shasnow/StarRailAssistant/releases/download/v0.7.0/SRAUpdater.exe)  
+或者直接下载本体，里面包含了更新器：[SRAv0.7.1](https://github.com/Shasnow/StarRailAssistant/releases/download/v0.7.1/StarRailAssistant_v0.7.1.zip)
 
 SRA0.6.5更新后添加了SRA更新器，无论您的SRA处于什么版本，甚至您没有安装SRA，SRA更新器都能帮你更新到最新版本。这意味着您完全可以把它当作下载器使用。
 
